@@ -9,3 +9,7 @@ allowBuilds:
 minimumReleaseAgeExclude:
   - dsh-antigravity-auth@0.1.12
   - '@cortexkit/antigravity-auth-core@3.1.2'
+overrides:
+  cross-spawn: "^7.1.1"
+  undici: "^8.12.2"
+  "@modelcontextprotocol/client": "^2.3.0"
